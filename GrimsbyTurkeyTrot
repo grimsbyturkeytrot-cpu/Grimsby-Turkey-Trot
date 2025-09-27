@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grimsby Turkey Trot 2026</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfaf6;
+      color: #333;
+    }
+    header {
+      background: #a94442;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #d9534f;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #a94442;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      background: #a94442;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 1rem;
+    }
+    .btn:hover {
+      background: #922d2b;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Grimsby Turkey Trot 2026</h1>
+    <p>Thanksgiving Morning · Grimsby, Ontario</p>
+  </header>
+
+  <nav>
+    <a href="#details">Event Details</a>
+    <a href="#registration">Registration</a>
+    <a href="#course">Course Map</a>
+    <a href="#sponsors">Sponsors</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="details">
+    <h2>📅 Event Details</h2>
+    <p><strong>Date:</strong> October 12, 2026</p>
+    <p><strong>Time:</strong> 9:00 AM Start</p>
+    <p><strong>Location:</strong> Downtown Grimsby, Ontario</p>
+    <p><strong>Distances:</strong> 5K Run/Walk · 10K Run</p>
+  </section>
+
+  <section id="registration">
+    <h2>🏃 Registration</h2>
+    <p><strong>Early Bird:</strong> $25 (until Sept 1)</p>
+    <p><strong>Regular:</strong> $35 (after Sept 1)</p>
+    <p><strong>Kids under 12:</strong> Free with adult entry</p>
+    <a class="btn" href="https://your-registration-link.com" target="_blank">Register Now</a>
+  </section>
+
+  <section id="course">
+    <h2>📍 Course Map</h2>
+    <p>Our scenic route through downtown Grimsby will be posted soon!</p>
+    <img src="course-map.jpg" alt="Course Map" style="width:100%;max-width:700px;">
+  </section>
+
+  <section id="sponsors">
+    <h2>🙌 Sponsors</h2>
+    <p>We are proud to be supported by local businesses!</p>
+    <p>(Add sponsor logos here)</p>
+  </section>
+
+  <section id="contact">
+    <h2>📧 Contact Us</h2>
+    <p>Email: <a href="mailto:grimsbyturkeytrot2026@gmail.com">grimsbyturkeytrot2026@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/grimsbyturkeytrot" target="_blank">@grimsbyturkeytrot</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Grimsby Turkey Trot. All rights reserved.</p>
+  </footer>
+</body>
+</html>
