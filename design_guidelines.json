@@ -1,0 +1,136 @@
+{
+  "project_context": {
+    "name": "The Grimsby On The Lake Turkey Trot",
+    "purpose": "Charity running event supporting Inclusion West Niagara",
+    "theme": "Awwwards Site-of-the-Day level, modern, fun, welcoming autumn-inspired",
+    "date": "October 10th 2026",
+    "location": "Casablanca Beach, 565 N Service Rd, Grimsby, ON"
+  },
+  "typography": {
+    "headings": {
+      "family": "Cormorant Garamond, serif",
+      "weights": ["300", "700"],
+      "usage": "Use for H1, H2, H3. Apply tracking-tighter for a premium editorial feel."
+    },
+    "body": {
+      "family": "Outfit, sans-serif",
+      "weights": ["300", "400", "500"],
+      "usage": "Highly readable, modern sans-serif for body text, paragraphs, and functional UI."
+    },
+    "accents": {
+      "family": "Caveat, cursive",
+      "weights": ["400"],
+      "usage": "Use for playful micro-interactions, numbered manifesto chapters, and organic signature elements."
+    },
+    "forbidden_fonts": ["Inter", "Space Grotesk", "Roboto", "Open Sans"]
+  },
+  "colors": {
+    "archetype": "ORGANIC & EARTHY",
+    "theme_mode": "Light mode prioritized (organic, daytime charity event vibe) with deep high-contrast autumn accents",
+    "background": {
+      "primary": "#F4F1EA",
+      "secondary": "#E8E2D5",
+      "card": "#FFFFFF"
+    },
+    "foreground": {
+      "primary": "#2C2421",
+      "secondary": "#5C4E46"
+    },
+    "brand": {
+      "terracotta": "#C75D3A",
+      "burnt_sienna": "#9C3F24",
+      "ochre": "#D68C3C",
+      "forest_green": "#2F4F3D"
+    },
+    "forbidden_colors": ["#1B93A4", "#7351B7"],
+    "rules": "High contrast. No generic full-screen gradients. Tint all neutral grays with warmth (orange/brown). Use forest green for success states/CTAs."
+  },
+  "visual_enhancers": {
+    "texture": "Implement a subtle SVG noise/grain overlay (opacity: 0.03) on the main background to kill digital flatness.",
+    "glassmorphism": "Used strictly for the sticky header: bg-[#F4F1EA]/80 backdrop-blur-xl backdrop-saturate-150 border-b border-[#5C4E46]/10. Never use 100% transparent.",
+    "borders": "Use 1px subtle borders (border-black/5 or border-white/20) to ground containers.",
+    "shadows": "Ambient, warm, diffused drop-shadows (shadow-[0_8px_32px_rgba(44,36,33,0.06)]). No harsh black shadows."
+  },
+  "grids_and_layouts": {
+    "spacing": "Generous spacing. Use p-8 to p-16 for internal card padding to prevent collision. Use py-24 to py-32 for main sections.",
+    "grids": "Use MODE A 'TETRIS' GRID for event highlights. Asymmetry creates tension. No standard Bootstrap columns. Base: grid-cols-1 md:grid-cols-8 lg:grid-cols-12 with gap-8 to gap-12.",
+    "alignment": "Optical alignment over geometrical. Left-align dense text. Never center everything."
+  },
+  "motion": {
+    "scroll": "Lenis smooth scrolling is MANDATORY for a premium feel.",
+    "hero_reveal": "Signature on-load masked line-by-line text reveal using Framer Motion (staggered translateY and opacity).",
+    "scroll_reveals": "Framer-motion scroll reveals (y: 40, opacity: 0 -> y: 0, opacity: 1, duration: 0.8, ease: easeOut) on section entrances.",
+    "micro_interactions": "Hover states on all buttons (slight scale up, bg shift).",
+    "marquee": "Slow editorial marquee for charity spotlight/sponsors using react-fast-marquee. Gap-24, slow drift, pale background with dark earthy text.",
+    "parallax": "Subtle parallax on the hero image or 3D background elements using Framer Motion useScroll hook."
+  },
+  "3d_libraries": {
+    "recommendation": "Framer Motion 3D or pure Framer Motion parallax is sufficient for the 'subtle parallax/3D hero moment'. Do not overcomplicate with heavy WebGL unless specifically rendering a 3D leaf particle system (TSParticles)."
+  },
+  "components_to_use": {
+    "buttons": "Shadcn Button (customized with pill-shape, organic brand colors).",
+    "forms": "Shadcn Form, Input, Textarea for Contact and Volunteer forms. Use brand focus rings.",
+    "accordion": "Shadcn Accordion for FAQ.",
+    "cards": "Raw div + Tailwind for creative layout, avoid rigid Shadcn Card.",
+    "icons": "lucide-react (default)."
+  },
+  "per_page_direction": {
+    "home": "Large kinetic autumn-themed hero with countdown timer to Oct 10 2026. Bento/Tetris grid for event highlights. Charity spotlight with editorial marquee. External Registration & Donate links.",
+    "about": "Numbered manifesto chapters using 'Caveat' font for numbers. Storytelling layout.",
+    "schedule": "Timeline UI: 7:30 AM Bib Pickup, 8:45 AM Kids 1km Dash, 9:00 AM 5km Run/Walk, 10:30 AM Awards.",
+    "location_map": "Embed placeholder course video + Interactive Google Maps embed. Location: Casablanca Beach, 565 N Service Rd, Grimsby, ON.",
+    "forms": "Volunteer Sign-up and Contact forms designed for DB integration. Form validation states.",
+    "gallery_results": "Photo gallery using masonry layout. Race results in clean, dense data table."
+  },
+  "image_urls": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1646867802148-b3ccd7ebf76d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxhdXR1bW4lMjBwYXJrJTIwcnVubmVyfGVufDB8fHx8MTc4NTgxODMyMXww&ixlib=rb-4.1.0&q=85",
+      "description": "Person running down a path in the woods. Use for Main Hero. Overlay with warm gradient to maintain contrast.",
+      "category": "Hero / Primary"
+    },
+    "course_info": {
+      "url": "https://images.unsplash.com/photo-1673733223122-f588871900e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxhdXR1bW4lMjBwYXJrJTIwcnVubmVyfGVufDB8fHx8MTc4NTgxODMyMXww&ixlib=rb-4.1.0&q=85",
+      "description": "Red and white road lined with trees and leaves. Great for Course Info or Maps background.",
+      "category": "Course Info"
+    },
+    "kids_dash": {
+      "url": "https://images.unsplash.com/photo-1623604407437-d8fce3bc61de?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxraWRzJTIwZnVuJTIwcnVufGVufDB8fHx8MTc4NTgxODMyNnww&ixlib=rb-4.1.0&q=85",
+      "description": "Kids having fun running outdoors. Use for Kids 1km Dash schedule section.",
+      "category": "Kids Dash"
+    },
+    "community_charity": {
+      "url": "https://images.unsplash.com/photo-1724344526531-5168ab8b034b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwzfHxhdXR1bW4lMjBjaGFyaXR5JTIwY29tbXVuaXR5fGVufDB8fHx8MTc4NTgxODMzMXww&ixlib=rb-4.1.0&q=85",
+      "description": "Road lined with fall leaves. Use for Inclusion West Niagara Charity spotlight section.",
+      "category": "Charity/About"
+    },
+    "texture": {
+      "url": "https://images.unsplash.com/photo-1516700675895-b2e35cae333c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHw0fHxhdXR1bW4lMjBjaGFyaXR5JTIwY29tbXVuaXR5fGVufDB8fHx8MTc4NTgxODMzMXww&ixlib=rb-4.1.0&q=85",
+      "description": "Dried maple leaves. Use for photo gallery or decorative textures.",
+      "category": "Texture/Decor"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure APCA/WCAG standards. Text over images MUST have text-shadow or a dark gradient overlay.",
+    "motion": "Respect prefers-reduced-motion in Framer Motion variants.",
+    "testing": "All interactive and key informational elements MUST include a data-testid attribute to facilitate robust automated testing."
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur). DO NOT use complete transparent background in header, overlays, any surface that has content under it.",
+    "You MUST NOT apply universal transition. Eg: transition: all. Always add transitions for specific interactive elements like button, input excluding transforms.",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Use sonner for toasts, located in /app/frontend/src/components/ui/sonner.js",
+    "All interactive and key informational elements MUST include a data-testid attribute to facilitate robust automated testing.",
+    "Build the application using React (.js/jsx) since no TypeScript setup is indicated."
+  ]
+}
