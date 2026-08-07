@@ -35,7 +35,7 @@ export default function About() {
       <PageHeader
         chapter="about the race"
         title="A little run with a lot of heart."
-        sub="Now in full stride, the Grimsby On The Lake Turkey Trot brings families, runners and neighbours together for one unforgettable autumn morning."
+        sub="It's our very first year! The inaugural Grimsby On The Lake Turkey Trot brings families, runners and neighbours together for one unforgettable autumn morning."
         image={IMAGES.course}
       />
 
