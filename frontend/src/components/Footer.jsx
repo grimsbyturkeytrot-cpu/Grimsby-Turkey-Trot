@@ -24,7 +24,7 @@ export const Footer = () => (
       <div className="md:col-span-4">
         <h4 className="font-accent text-2xl text-ochre">Explore</h4>
         <ul className="mt-4 grid grid-cols-2 gap-y-2 text-sm">
-          {[...NAV, { label: "Registration", to: "/registration" }, { label: "Donate Page", to: "/donate" }].map((n) => (
+          {[...NAV, { label: "Donate", to: "/donate" }].map((n) => (
             <li key={n.to}>
               <Link to={n.to} className="text-cream/75 hover:text-white transition-colors duration-200">
                 {n.label}

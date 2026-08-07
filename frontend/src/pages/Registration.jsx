@@ -4,13 +4,12 @@ import { PageHeader, CTAButton, Kicker } from "../components/Bits";
 import { Reveal } from "../components/Reveal";
 import { EVENT, LINKS } from "../lib/site";
 
-const SHIRT_FRONT = "https://customer-assets-lxgj4vgw.emergentagent.net/job_trot-for-inclusion/artifacts/9jkgbqtu_GOTLTurkeyTrot%20Tshirt%20Design%2C%20Front%20%282%29.png";
-const SHIRT_BACK = "https://customer-assets-lxgj4vgw.emergentagent.net/job_trot-for-inclusion/artifacts/9oagp7e4_GOTLTurkeyTrot%20Tshirt%20Design%2C%20Back%20%281%29.png";
+const SHIRT_FRONT = `${process.env.PUBLIC_URL}/media/shirt-front.png`;
+const SHIRT_BACK = `${process.env.PUBLIC_URL}/media/shirt-back.png`;
 
 const TIERS = [
   { name: "Kids 1 km Dash", price: "$20", icon: Baby, perks: ["Ages 4–12", "Free event t-shirt", "Finisher medal"] },
   { name: "5 km Run / Walk", price: "$75", icon: Timer, perks: ["Chip timing", "Free event t-shirt", "Finisher medal", "Post-race snacks"], featured: true },
-  { name: "Family Pack", price: "$180", icon: Shirt, perks: ["Up to 4 entries", "Free t-shirts", "Finisher medals"] },
 ];
 
 export default function Registration() {
@@ -23,7 +22,7 @@ export default function Registration() {
         sub={`Secure your spot for ${EVENT.dateLabel}. Registration is quick, and every entry directly supports ${EVENT.charity}.`}
       />
 
-      <section className="mx-auto max-w-7xl px-5 sm:px-8 pb-16 grid gap-6 md:grid-cols-3">
+      <section className="mx-auto max-w-3xl px-5 sm:px-8 pb-16 grid gap-6 sm:grid-cols-2">
         {TIERS.map((t, i) => {
           const Icon = t.icon;
           return (
@@ -65,16 +64,16 @@ export default function Registration() {
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           <Reveal className="lg:col-span-2">
-            <div className="h-full rounded-3xl bg-cream-200 border border-black/5 shadow-warm p-8 sm:p-10">
-              <div className="flex items-center gap-2 text-terracotta font-semibold"><Shirt size={20} /> Free event t-shirt</div>
+            <div className="h-full rounded-3xl bg-black border border-white/10 shadow-warm-lg p-8 sm:p-10">
+              <div className="flex items-center gap-2 text-ochre font-semibold"><Shirt size={20} /> Free event t-shirt</div>
               <div className="mt-6 grid grid-cols-2 gap-6">
                 <div className="text-center">
-                  <img src={SHIRT_FRONT} alt="Turkey Trot t-shirt front" className="w-full h-64 object-contain" data-testid="shirt-front" />
-                  <p className="mt-2 text-xs uppercase tracking-widest text-ink-soft">Front</p>
+                  <img src={SHIRT_FRONT} alt="Turkey Trot t-shirt front" className="w-full h-72 object-contain" data-testid="shirt-front" />
+                  <p className="mt-2 text-xs uppercase tracking-widest text-cream/60">Front</p>
                 </div>
                 <div className="text-center">
-                  <img src={SHIRT_BACK} alt="Turkey Trot t-shirt back" className="w-full h-64 object-contain" data-testid="shirt-back" />
-                  <p className="mt-2 text-xs uppercase tracking-widest text-ink-soft">Back</p>
+                  <img src={SHIRT_BACK} alt="Turkey Trot t-shirt back" className="w-full h-72 object-contain" data-testid="shirt-back" />
+                  <p className="mt-2 text-xs uppercase tracking-widest text-cream/60">Back</p>
                 </div>
               </div>
             </div>
@@ -98,9 +97,8 @@ export default function Registration() {
         <Reveal>
           <Kicker>secure checkout</Kicker>
           <p className="mt-3 text-ink-soft leading-relaxed">
-            Registration is handled by our official race partner. Click any button above to complete
-            your entry, choose your shirt size and pay securely. Prices shown are illustrative — final
-            pricing appears at checkout.
+            Registration is handled by our official race partner, Race Roster. Click any button above to
+            complete your entry, choose your shirt size and pay securely.
           </p>
         </Reveal>
       </section>
