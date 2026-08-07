@@ -1,21 +1,15 @@
 import { useState } from "react";
-import Marquee from "react-fast-marquee";
 import { toast } from "sonner";
-import { Star, ArrowUpRight, Mail, Loader2, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, Mail, Loader2, CheckCircle2 } from "lucide-react";
 import { Seo } from "../components/Seo";
 import { PageHeader, Kicker } from "../components/Bits";
 import { Reveal } from "../components/Reveal";
 import { api } from "../lib/api";
-import { IMAGES, OWNER_EMAIL } from "../lib/site";
+import { OWNER_EMAIL } from "../lib/site";
 
-const tierOrder = ["Presenting", "Gold", "Silver"];
 const field = "w-full rounded-xl border border-cream/20 bg-white/10 px-4 py-3 text-cream placeholder:text-cream/50 outline-none focus:border-ochre focus:ring-2 focus:ring-ochre/30 transition-colors duration-200";
 
 export default function Sponsors() {
-  const byTier = tierOrder
-    .map((t) => ({ tier: t, items: IMAGES.sponsors.filter((s) => s.tier === t) }))
-    .filter((g) => g.items.length);
-
   const [form, setForm] = useState({ name: "", email: "", company: "", message: "" });
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
@@ -42,43 +36,14 @@ export default function Sponsors() {
 
   return (
     <>
-      <Seo title="Sponsors" path="/sponsors" description="Meet the local businesses powering the Grimsby On The Lake Turkey Trot." />
+      <Seo title="Sponsors" path="/sponsors" description="Become a sponsor of the Grimsby On The Lake Turkey Trot and support Inclusion West Niagara." />
       <PageHeader
         chapter="our partners"
-        title="Powered by our community."
-        sub="These generous local businesses help us keep entry fees low and donations high. Support the ones who support inclusion."
+        title="Sponsor the trot."
+        sub="Local businesses are the wind at our backs. Partner with us to keep entry fees low, donations high, and inclusion front and centre."
       />
 
-      <section className="bg-cream-200 py-10 border-y border-ink/10">
-        <Marquee speed={35} gradient={false} className="marquee-mask">
-          {[...IMAGES.sponsors, ...IMAGES.sponsors].map((s, i) => (
-            <img key={i} src={s.logo} alt={s.name} className="mx-12 h-16 w-auto object-contain" />
-          ))}
-        </Marquee>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-5 sm:px-8 py-20">
-        {byTier.map((g, gi) => (
-          <div key={g.tier} className="mb-14">
-            <div className="flex items-center gap-3">
-              <Star size={18} className="text-ochre fill-ochre" />
-              <h2 className="font-display text-3xl font-semibold">{g.tier} Sponsors</h2>
-            </div>
-            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {g.items.map((s, i) => (
-                <Reveal key={s.name} delay={i * 0.08}>
-                  <div className="group rounded-3xl bg-white border border-black/5 p-10 shadow-warm hover:shadow-warm-lg hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center">
-                    <img src={s.logo} alt={s.name} className="h-24 w-auto object-contain" />
-                    <p className="mt-6 font-semibold">{s.name}</p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        ))}
-      </section>
-
-      <section id="become-a-sponsor" className="mx-auto max-w-7xl px-5 sm:px-8 pb-24 sm:pb-32">
+      <section id="become-a-sponsor" className="mx-auto max-w-7xl px-5 sm:px-8 py-8 pb-24 sm:pb-32">
         <Reveal>
           <div className="rounded-3xl bg-forest text-cream px-8 py-14 sm:px-16 sm:py-20 grid gap-12 lg:grid-cols-2 items-start">
             <div>
@@ -89,7 +54,7 @@ export default function Sponsors() {
               <p className="mt-4 max-w-md text-cream/80 leading-relaxed">
                 Sponsorship packages include shirt placement, banners at the finish line and social media
                 shout-outs — plus the good feeling of funding inclusion in West Niagara. Send us a note and
-                we'll get right back to you.
+                we'll get right back to you with our sponsor kit.
               </p>
               <a
                 href={`mailto:${OWNER_EMAIL}`}

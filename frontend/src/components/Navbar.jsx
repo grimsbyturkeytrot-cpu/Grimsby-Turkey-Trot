@@ -27,8 +27,8 @@ export const Navbar = () => {
     >
       <nav className="mx-auto max-w-7xl px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5 group" data-testid="nav-logo">
-          <span className="grid place-items-center h-10 w-10 rounded-full bg-terracotta shadow-warm overflow-hidden transition-transform duration-300 group-hover:-rotate-6">
-            <img src={LOGO} alt="Turkey Trot logo" className="h-7 w-7 object-contain" />
+          <span className="h-10 w-10 shrink-0 transition-transform duration-300 group-hover:-rotate-6">
+            <img src={LOGO} alt="Turkey Trot logo" className="h-10 w-10 object-contain" />
           </span>
           <span className="flex flex-col leading-none">
             <span className={`text-[9px] sm:text-[10px] uppercase tracking-[0.22em] font-medium transition-colors duration-300 ${solid ? "text-ink-soft" : "text-white/70"}`}>
