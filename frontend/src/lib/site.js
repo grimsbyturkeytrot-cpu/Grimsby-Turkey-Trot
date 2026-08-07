@@ -47,8 +47,8 @@ export const SCHEDULE = [
 ];
 
 export const HIGHLIGHTS = [
-  { title: "Chip-Timed 5 km", desc: "Accurate results along a flat, scenic lakeside course." },
-  { title: "Kids 1 km Dash", desc: "A safe, fun run for ages 4–12 with a finisher medal for all." },
+  { title: "Chip-Timed 5 km", desc: "Accurate results along a flat, scenic lakeside course.", price: "$75" },
+  { title: "Kids 1 km Dash", desc: "A safe, fun run for ages 4–12 with a finisher medal for all.", price: "$20" },
   { title: "Every Dollar Gives Back", desc: "100% of proceeds support Inclusion West Niagara." },
 ];
 

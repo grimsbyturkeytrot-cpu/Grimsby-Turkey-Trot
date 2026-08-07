@@ -124,11 +124,18 @@ export default function Home() {
                 <div
                   className={`group h-full rounded-3xl p-8 sm:p-10 border shadow-warm-lg transition-transform duration-300 hover:-translate-y-1 ${t.card}`}
                 >
+                <div className="flex items-start justify-between gap-4">
                   <div className={`grid place-items-center h-12 w-12 rounded-2xl ${t.icon}`}>
                     <Icon size={22} />
                   </div>
-                  <h3 className="mt-6 font-display text-2xl sm:text-3xl font-semibold">{h.title}</h3>
-                  <p className={`mt-3 text-base leading-relaxed ${t.desc}`}>{h.desc}</p>
+                  {h.price && (
+                    <span className="font-display text-3xl sm:text-4xl font-semibold leading-none" data-testid={`highlight-price-${i}`}>
+                      {h.price}
+                    </span>
+                  )}
+                </div>
+                <h3 className="mt-6 font-display text-2xl sm:text-3xl font-semibold">{h.title}</h3>
+                <p className={`mt-3 text-base leading-relaxed ${t.desc}`}>{h.desc}</p>
                 </div>
               </Reveal>
             );

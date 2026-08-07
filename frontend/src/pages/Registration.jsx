@@ -8,9 +8,9 @@ const SHIRT_FRONT = "https://customer-assets-lxgj4vgw.emergentagent.net/job_trot
 const SHIRT_BACK = "https://customer-assets-lxgj4vgw.emergentagent.net/job_trot-for-inclusion/artifacts/9oagp7e4_GOTLTurkeyTrot%20Tshirt%20Design%2C%20Back%20%281%29.png";
 
 const TIERS = [
-  { name: "Kids 1 km Dash", price: "$15", icon: Baby, perks: ["Ages 4–12", "Free event t-shirt", "Finisher medal"] },
-  { name: "5 km Run / Walk", price: "$40", icon: Timer, perks: ["Chip timing", "Free event t-shirt", "Finisher medal", "Post-race snacks"], featured: true },
-  { name: "Family Pack", price: "$95", icon: Shirt, perks: ["Up to 4 entries", "Free t-shirts", "Finisher medals"] },
+  { name: "Kids 1 km Dash", price: "$20", icon: Baby, perks: ["Ages 4–12", "Free event t-shirt", "Finisher medal"] },
+  { name: "5 km Run / Walk", price: "$75", icon: Timer, perks: ["Chip timing", "Free event t-shirt", "Finisher medal", "Post-race snacks"], featured: true },
+  { name: "Family Pack", price: "$180", icon: Shirt, perks: ["Up to 4 entries", "Free t-shirts", "Finisher medals"] },
 ];
 
 export default function Registration() {
