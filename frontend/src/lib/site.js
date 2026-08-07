@@ -24,7 +24,7 @@ export const OWNER_EMAIL = "grimsbyturkeytrot@gmail.com";
 export const OWNER_PHONE = "9058705823";
 export const OWNER_PHONE_DISPLAY = "(905) 870-5823";
 
-export const LOGO = "https://static.prod-images.emergentagent.com/jobs/5628de4e-f78f-45eb-8144-a41d5b06bd82/images/d58b0e80776f1fe618ad39b7b8880912bd78f9f8c4b632ef501b69bcefbd5feb.jpeg";
+export const LOGO = `${process.env.PUBLIC_URL}/media/logo.png`;
 
 export const NAV = [
   { label: "Home", to: "/" },

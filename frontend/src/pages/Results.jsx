@@ -1,75 +1,40 @@
-import { useState } from "react";
-import { Medal } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Trophy, ArrowUpRight } from "lucide-react";
 import { Seo } from "../components/Seo";
 import { PageHeader } from "../components/Bits";
 import { Reveal } from "../components/Reveal";
-import { RESULTS } from "../lib/site";
+import { EVENT, LINKS } from "../lib/site";
 
 export default function Results() {
-  const cats = ["All", ...Array.from(new Set(RESULTS.map((r) => r.cat)))];
-  const [cat, setCat] = useState("All");
-  const rows = cat === "All" ? RESULTS : RESULTS.filter((r) => r.cat === cat);
-
   return (
     <>
-      <Seo title="Race Results" path="/results" description="Official chip-timed results from the Grimsby On The Lake Turkey Trot." />
+      <Seo title="Race Results" path="/results" description="Official chip-timed results from the Grimsby On The Lake Turkey Trot will be posted here after race day." />
       <PageHeader
         chapter="the finish line"
         title="Official race results."
-        sub="Chip-timed results from the most recent Turkey Trot. Congratulations to every single finisher — you make this event fly."
+        sub={`Results haven't been posted yet — the ${EVENT.shortName} takes place ${EVENT.dateLabel}. Check back here shortly after the race for official chip-timed times.`}
       />
 
-      <section className="mx-auto max-w-5xl px-5 sm:px-8 pb-24 sm:pb-32">
-        <div className="flex flex-wrap gap-2 mb-6">
-          {cats.map((c) => (
-            <button
-              key={c}
-              onClick={() => setCat(c)}
-              className={`px-4 py-2 rounded-full text-sm font-medium transition-colors duration-200 ${
-                cat === c ? "bg-terracotta text-white" : "bg-white border border-black/5 text-ink-soft hover:text-terracotta"
-              }`}
-              data-testid={`results-filter-${c.replace(/\s+/g, "-").toLowerCase()}`}
-            >
-              {c}
-            </button>
-          ))}
-        </div>
-
+      <section className="mx-auto max-w-3xl px-5 sm:px-8 pb-24 sm:pb-32">
         <Reveal>
-          <div className="overflow-hidden rounded-3xl bg-white border border-black/5 shadow-warm">
-            <table className="w-full text-left" data-testid="results-table">
-              <thead>
-                <tr className="bg-cream-200 text-xs uppercase tracking-widest text-ink-soft">
-                  <th className="py-4 px-5">#</th>
-                  <th className="py-4 px-5">Name</th>
-                  <th className="py-4 px-5 hidden sm:table-cell">Category</th>
-                  <th className="py-4 px-5">Time</th>
-                  <th className="py-4 px-5 hidden sm:table-cell">Pace</th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((r, i) => (
-                  <tr key={i} className="border-t border-ink/5 hover:bg-cream-100 transition-colors duration-150">
-                    <td className="py-4 px-5">
-                      {r.place <= 3 ? (
-                        <span className="inline-flex items-center gap-1 font-semibold text-terracotta">
-                          <Medal size={15} /> {r.place}
-                        </span>
-                      ) : (
-                        <span className="text-ink-soft">{r.place}</span>
-                      )}
-                    </td>
-                    <td className="py-4 px-5 font-medium">{r.name}</td>
-                    <td className="py-4 px-5 hidden sm:table-cell text-ink-soft">{r.cat}</td>
-                    <td className="py-4 px-5 font-display text-lg font-semibold">{r.time}</td>
-                    <td className="py-4 px-5 hidden sm:table-cell text-ink-soft">{r.pace}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="rounded-3xl bg-white border border-black/5 shadow-warm p-12 sm:p-16 text-center" data-testid="results-empty">
+            <div className="mx-auto grid place-items-center h-16 w-16 rounded-2xl bg-terracotta/10 text-terracotta">
+              <Trophy size={30} />
+            </div>
+            <h2 className="mt-6 font-display text-3xl sm:text-4xl font-semibold">Results coming soon</h2>
+            <p className="mt-3 text-ink-soft leading-relaxed max-w-md mx-auto">
+              Every finisher's official time will be published on this page within 24 hours of the {EVENT.dateLabel} race. Lace up and register to see your name here!
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3 justify-center">
+              <a href={LINKS.register} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-sienna transition-all duration-200 hover:scale-105 shadow-warm" data-testid="results-register">
+                Register now <ArrowUpRight size={16} />
+              </a>
+              <Link to="/schedule" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-ink/20 text-sm font-semibold hover:border-terracotta hover:text-terracotta transition-colors duration-200">
+                Race day schedule
+              </Link>
+            </div>
           </div>
         </Reveal>
-        <p className="mt-4 text-xs text-ink-soft">Sample results shown. Full official results are posted here within 24 hours of race day.</p>
       </section>
     </>
   );
