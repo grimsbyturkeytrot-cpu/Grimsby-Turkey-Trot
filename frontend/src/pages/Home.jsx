@@ -110,8 +110,7 @@ export default function Home() {
             const spans = [
               "md:col-span-5 lg:col-span-7",
               "md:col-span-3 lg:col-span-5",
-              "md:col-span-3 lg:col-span-5",
-              "md:col-span-5 lg:col-span-7",
+              "md:col-span-8 lg:col-span-12",
             ];
             const dark = i % 3 === 0;
             return (
