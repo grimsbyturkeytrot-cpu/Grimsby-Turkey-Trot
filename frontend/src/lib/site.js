@@ -13,13 +13,18 @@ export const EVENT = {
   },
 };
 
-// External links (client to provide final URLs)
+// External links
 export const LINKS = {
-  register: "https://runsignup.com",
-  donate: "https://www.canadahelps.org",
+  register: "https://raceroster.com/",
+  donate: "https://inclusionwestniagara.ca/",
 };
 
-export const LOGO = "https://static.prod-images.emergentagent.com/jobs/5628de4e-f78f-45eb-8144-a41d5b06bd82/images/5e2bedc88b7206cdec63cc4339ccf61adddb0fbd9580323318d76b3d13171b6f.jpeg";
+export const CHARITY_URL = "https://inclusionwestniagara.ca/";
+export const OWNER_EMAIL = "grimsbyturkeytrot@gmail.com";
+export const OWNER_PHONE = "9058705823";
+export const OWNER_PHONE_DISPLAY = "(905) 870-5823";
+
+export const LOGO = "https://static.prod-images.emergentagent.com/jobs/5628de4e-f78f-45eb-8144-a41d5b06bd82/images/8e8ce2feab6acefc84b7bc2c1dcf001ff9aad5a6bcb382f3727489c5adb23304.jpeg";
 
 export const NAV = [
   { label: "Home", to: "/" },

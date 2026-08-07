@@ -7,7 +7,7 @@ import { Seo } from "../components/Seo";
 import { Countdown } from "../components/Countdown";
 import { Reveal, MaskLine } from "../components/Reveal";
 import { Kicker, CTAButton } from "../components/Bits";
-import { EVENT, LINKS, HIGHLIGHTS, IMAGES, SCHEDULE } from "../lib/site";
+import { EVENT, LINKS, CHARITY_URL, HIGHLIGHTS, IMAGES, SCHEDULE } from "../lib/site";
 
 const iconFor = [Timer, Users, Heart, Trophy];
 
@@ -41,8 +41,9 @@ export default function Home() {
           </motion.div>
 
           <h1 className="mt-3 font-display font-semibold text-white tracking-tight text-[3.25rem] leading-[0.95] sm:text-7xl lg:text-8xl">
-            <MaskLine delay={0.15}>On The Lake</MaskLine>
-            <MaskLine delay={0.3}>
+            <MaskLine delay={0.1}><span className="text-ochre">Grimsby</span></MaskLine>
+            <MaskLine delay={0.22}>On The Lake</MaskLine>
+            <MaskLine delay={0.34}>
               <span className="text-ochre">Turkey Trot</span>
             </MaskLine>
           </h1>
@@ -112,27 +113,22 @@ export default function Home() {
               "md:col-span-3 lg:col-span-5",
               "md:col-span-8 lg:col-span-12",
             ];
-            const dark = i % 3 === 0;
+            const themes = [
+              { card: "bg-forest text-cream border-forest", icon: "bg-cream/15 text-ochre", desc: "text-cream/75" },
+              { card: "bg-terracotta text-white border-terracotta", icon: "bg-white/20 text-white", desc: "text-white/85" },
+              { card: "bg-ochre text-ink border-ochre", icon: "bg-ink/10 text-ink", desc: "text-ink/70" },
+            ];
+            const t = themes[i % themes.length];
             return (
               <Reveal key={h.title} delay={i * 0.08} className={spans[i]}>
                 <div
-                  className={`group h-full rounded-3xl p-8 sm:p-10 border transition-all duration-300 hover:-translate-y-1 ${
-                    dark
-                      ? "bg-forest text-cream border-forest shadow-warm-lg"
-                      : "bg-white text-ink border-black/5 shadow-warm hover:shadow-warm-lg"
-                  }`}
+                  className={`group h-full rounded-3xl p-8 sm:p-10 border shadow-warm-lg transition-transform duration-300 hover:-translate-y-1 ${t.card}`}
                 >
-                  <div
-                    className={`grid place-items-center h-12 w-12 rounded-2xl ${
-                      dark ? "bg-ochre/20 text-ochre" : "bg-terracotta/10 text-terracotta"
-                    }`}
-                  >
+                  <div className={`grid place-items-center h-12 w-12 rounded-2xl ${t.icon}`}>
                     <Icon size={22} />
                   </div>
                   <h3 className="mt-6 font-display text-2xl sm:text-3xl font-semibold">{h.title}</h3>
-                  <p className={`mt-3 text-base leading-relaxed ${dark ? "text-cream/75" : "text-ink-soft"}`}>
-                    {h.desc}
-                  </p>
+                  <p className={`mt-3 text-base leading-relaxed ${t.desc}`}>{h.desc}</p>
                 </div>
               </Reveal>
             );
@@ -144,17 +140,17 @@ export default function Home() {
       <section className="relative z-10 bg-cream-200 py-24 sm:py-32" data-testid="charity-spotlight">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 grid gap-12 lg:grid-cols-2 items-center">
           <Reveal>
-            <div className="relative">
+            <a href={CHARITY_URL} target="_blank" rel="noopener noreferrer" className="relative block group" data-testid="charity-image-link">
               <img
                 src={IMAGES.charity}
                 alt="Autumn community path"
-                className="rounded-3xl object-cover w-full h-[420px] shadow-warm-lg"
+                className="rounded-3xl object-cover w-full h-[420px] shadow-warm-lg transition-transform duration-500 group-hover:scale-[1.02]"
               />
               <div className="absolute -bottom-6 -right-4 sm:right-6 bg-terracotta text-white rounded-2xl px-6 py-5 shadow-warm-lg">
                 <p className="font-display text-4xl font-semibold leading-none">100%</p>
                 <p className="text-xs uppercase tracking-widest mt-1 text-white/85">of proceeds donated</p>
               </div>
-            </div>
+            </a>
           </Reveal>
           <Reveal delay={0.12}>
             <Kicker>the cause</Kicker>
@@ -167,8 +163,8 @@ export default function Home() {
               and lifelong friendships right here in Niagara.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <CTAButton href={LINKS.donate} variant="forest">
-                <Heart size={16} /> Donate to the cause
+              <CTAButton href={CHARITY_URL} variant="forest" data-testid="charity-visit">
+                <Heart size={16} /> Support Inclusion West Niagara
               </CTAButton>
               <Link
                 to="/about"

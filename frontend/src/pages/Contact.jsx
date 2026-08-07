@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { toast } from "sonner";
-import { Mail, MapPin, Loader2, CheckCircle2, Instagram, Facebook } from "lucide-react";
+import { Mail, MapPin, Phone, Loader2, CheckCircle2, Instagram, Facebook } from "lucide-react";
 import { Seo } from "../components/Seo";
 import { PageHeader } from "../components/Bits";
 import { Reveal } from "../components/Reveal";
 import { api } from "../lib/api";
-import { EVENT } from "../lib/site";
+import { EVENT, OWNER_EMAIL, OWNER_PHONE, OWNER_PHONE_DISPLAY } from "../lib/site";
 
 const field = "w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-ink placeholder:text-ink-soft/60 outline-none focus:border-terracotta focus:ring-2 focus:ring-terracotta/20 transition-colors duration-200";
 
@@ -45,7 +45,10 @@ export default function Contact() {
               <span>{EVENT.location.name}<br /><span className="text-ink-soft text-sm">{EVENT.location.address}</span></span>
             </p>
             <p className="mt-5 flex items-center gap-3"><Mail size={20} className="text-terracotta" />
-              <a href="mailto:hello@grimsbyturkeytrot.ca" className="hover:text-terracotta transition-colors duration-200">hello@grimsbyturkeytrot.ca</a>
+              <a href={`mailto:${OWNER_EMAIL}`} className="hover:text-terracotta transition-colors duration-200" data-testid="contact-email-link">{OWNER_EMAIL}</a>
+            </p>
+            <p className="mt-4 flex items-center gap-3"><Phone size={20} className="text-terracotta" />
+              <a href={`tel:${OWNER_PHONE}`} className="hover:text-terracotta transition-colors duration-200" data-testid="contact-phone-link">{OWNER_PHONE_DISPLAY}</a>
             </p>
             <div className="mt-6 flex gap-3">
               <a href="#" className="grid place-items-center h-10 w-10 rounded-full bg-cream-200 hover:bg-terracotta hover:text-white transition-colors duration-200"><Instagram size={18} /></a>

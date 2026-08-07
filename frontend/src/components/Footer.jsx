@@ -7,7 +7,7 @@ export const Footer = () => (
     <div className="mx-auto max-w-7xl px-5 sm:px-8 py-16 grid gap-12 md:grid-cols-12">
       <div className="md:col-span-5">
         <div className="flex items-center gap-2.5">
-          <span className="grid place-items-center h-10 w-10 rounded-full bg-white overflow-hidden">
+          <span className="grid place-items-center h-10 w-10 rounded-full bg-terracotta overflow-hidden">
             <img src={LOGO} alt="Turkey Trot logo" className="h-7 w-7 object-contain" />
           </span>
           <span className="font-display text-2xl font-semibold text-cream leading-tight">Grimsby On The Lake<br />Turkey Trot</span>
