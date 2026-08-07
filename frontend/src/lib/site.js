@@ -19,6 +19,8 @@ export const LINKS = {
   donate: "https://www.canadahelps.org",
 };
 
+export const LOGO = "https://static.prod-images.emergentagent.com/jobs/5628de4e-f78f-45eb-8144-a41d5b06bd82/images/5e2bedc88b7206cdec63cc4339ccf61adddb0fbd9580323318d76b3d13171b6f.jpeg";
+
 export const NAV = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
@@ -46,6 +48,7 @@ export const HIGHLIGHTS = [
 ];
 
 export const IMAGES = {
+  grimsby: "https://customer-assets-lxgj4vgw.emergentagent.net/job_trot-for-inclusion/artifacts/mwrupgp8_fe43cb0772a98f49542ba0db8504cd39_blob%20%281%29.webp",
   hero: "https://images.unsplash.com/photo-1646867802148-b3ccd7ebf76d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxhdXR1bW4lMjBwYXJrJTIwcnVubmVyfGVufDB8fHx8MTc4NTgxODMyMXww&ixlib=rb-4.1.0&q=85",
   course: "https://images.unsplash.com/photo-1673733223122-f588871900e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxhdXR1bW4lMjBwYXJrJTIwcnVubmVyfGVufDB8fHx8MTc4NTgxODMyMXww&ixlib=rb-4.1.0&q=85",
   kids: "https://images.unsplash.com/photo-1623604407437-d8fce3bc61de?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxraWRzJTIwZnVuJTIwcnVufGVufDB8fHx8MTc4NTgxODMyNnww&ixlib=rb-4.1.0&q=85",

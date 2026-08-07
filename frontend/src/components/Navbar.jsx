@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { Menu, X, Bird } from "lucide-react";
-import { NAV, LINKS } from "../lib/site";
+import { Menu, X } from "lucide-react";
+import { NAV, LINKS, LOGO } from "../lib/site";
 
 export const Navbar = () => {
   const [open, setOpen] = useState(false);
@@ -26,12 +26,17 @@ export const Navbar = () => {
       data-testid="navbar"
     >
       <nav className="mx-auto max-w-7xl px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2 group" data-testid="nav-logo">
-          <span className="grid place-items-center h-9 w-9 rounded-full bg-terracotta text-white transition-transform duration-300 group-hover:rotate-12">
-            <Bird size={18} />
+        <Link to="/" className="flex items-center gap-2.5 group" data-testid="nav-logo">
+          <span className="grid place-items-center h-10 w-10 rounded-full bg-white shadow-warm overflow-hidden transition-transform duration-300 group-hover:-rotate-6">
+            <img src={LOGO} alt="Turkey Trot logo" className="h-7 w-7 object-contain" />
           </span>
-          <span className={`font-display text-xl sm:text-2xl font-semibold leading-none tracking-tight transition-colors duration-300 ${solid ? "text-ink" : "text-white"}`}>
-            Turkey Trot
+          <span className="flex flex-col leading-none">
+            <span className={`text-[9px] sm:text-[10px] uppercase tracking-[0.22em] font-medium transition-colors duration-300 ${solid ? "text-ink-soft" : "text-white/70"}`}>
+              Grimsby On The Lake
+            </span>
+            <span className={`font-display text-xl sm:text-2xl font-semibold tracking-tight transition-colors duration-300 ${solid ? "text-ink" : "text-white"}`}>
+              Turkey Trot
+            </span>
           </span>
         </Link>
 

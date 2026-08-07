@@ -211,10 +211,9 @@ export default function Home() {
       {/* LOCATION CTA */}
       <section className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 pb-24 sm:pb-32">
         <Reveal>
-          <div className="relative overflow-hidden rounded-3xl bg-forest text-cream px-8 py-14 sm:px-16 sm:py-20">
-            <div className="absolute right-0 top-0 h-full w-1/2 opacity-20 hidden sm:block">
-              <img src={IMAGES.leaves} alt="" className="h-full w-full object-cover" />
-            </div>
+          <div className="relative overflow-hidden rounded-3xl px-8 py-14 sm:px-16 sm:py-24 text-cream">
+            <img src={IMAGES.grimsby} alt="Aerial sunset view of Grimsby on the lake" className="absolute inset-0 h-full w-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-r from-forest via-forest/90 to-forest/30" />
             <div className="relative max-w-xl">
               <p className="flex items-center gap-2 text-ochre">
                 <MapPin size={18} /> <span className="font-accent text-2xl">Casablanca Beach</span>

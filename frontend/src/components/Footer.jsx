@@ -1,16 +1,16 @@
 import { Link } from "react-router-dom";
-import { Bird, MapPin, Mail, Heart } from "lucide-react";
-import { NAV, EVENT, LINKS } from "../lib/site";
+import { MapPin, Mail, Heart } from "lucide-react";
+import { NAV, EVENT, LINKS, LOGO } from "../lib/site";
 
 export const Footer = () => (
   <footer className="relative z-10 bg-forest text-cream/90" data-testid="footer">
     <div className="mx-auto max-w-7xl px-5 sm:px-8 py-16 grid gap-12 md:grid-cols-12">
       <div className="md:col-span-5">
-        <div className="flex items-center gap-2">
-          <span className="grid place-items-center h-9 w-9 rounded-full bg-terracotta text-white">
-            <Bird size={18} />
+        <div className="flex items-center gap-2.5">
+          <span className="grid place-items-center h-10 w-10 rounded-full bg-white overflow-hidden">
+            <img src={LOGO} alt="Turkey Trot logo" className="h-7 w-7 object-contain" />
           </span>
-          <span className="font-display text-2xl font-semibold text-cream">Grimsby Turkey Trot</span>
+          <span className="font-display text-2xl font-semibold text-cream leading-tight">Grimsby On The Lake<br />Turkey Trot</span>
         </div>
         <p className="mt-4 max-w-sm text-sm leading-relaxed text-cream/70">
           A family-friendly charity run on the shore of Lake Ontario. Every stride supports {EVENT.charity}.
