@@ -43,7 +43,7 @@ export const SCHEDULE = [
   { time: "7:30 AM", title: "Bib Pickup Opens", desc: "Grab your race kit, timing chip and cheer on friends at Casablanca Beach." },
   { time: "8:45 AM", title: "Kids 1 km Dash", desc: "Our littlest trotters take the lead. Every finisher earns a medal." },
   { time: "9:00 AM", title: "5 km Run / Walk", desc: "The main event along the shoreline — run it, walk it, or stroll with the family." },
-  { time: "10:30 AM", title: "Awards & Celebration", desc: "Prizes, hot cider and the best-dressed turkey costume contest." },
+  { time: "10:30 AM", title: "Awards & Celebration", desc: "Prizes, post-race snacks for an energy boost, and a cheer for every finisher." },
 ];
 
 export const HIGHLIGHTS = [

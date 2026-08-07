@@ -6,7 +6,7 @@ import { EVENT, LINKS } from "../lib/site";
 
 const TIERS = [
   { name: "Kids 1 km Dash", price: "$15", icon: Baby, perks: ["Ages 4–12", "Finisher medal", "Race day fun"] },
-  { name: "5 km Run / Walk", price: "$40", icon: Timer, perks: ["Chip timing", "Event t-shirt", "Post-race cider"], featured: true },
+  { name: "5 km Run / Walk", price: "$40", icon: Timer, perks: ["Chip timing", "Event t-shirt", "Post-race snacks"], featured: true },
   { name: "Family Pack", price: "$95", icon: Shirt, perks: ["Up to 4 entries", "Mixed distances", "Best value"] },
 ];
 

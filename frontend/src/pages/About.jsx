@@ -23,8 +23,8 @@ const CHAPTERS = [
   },
   {
     n: "04",
-    title: "Come for the run, stay for the party.",
-    body: "Hot cider, live music, a best-dressed turkey costume contest and the loudest finish-line cheer squad in Niagara. Bring the whole flock.",
+    title: "Fuel up at the finish.",
+    body: "Cross the line to post-race snacks for a well-earned energy boost, cheer on every finisher, and soak up the community spirit on the shore. Bring the whole flock!",
   },
 ];
 
