@@ -2,7 +2,7 @@ import { MapPin, Navigation, Car, Play } from "lucide-react";
 import { Seo } from "../components/Seo";
 import { PageHeader, CTAButton, Kicker } from "../components/Bits";
 import { Reveal } from "../components/Reveal";
-import { EVENT, IMAGES } from "../lib/site";
+import { EVENT } from "../lib/site";
 
 export default function RaceMap() {
   return (
@@ -19,20 +19,20 @@ export default function RaceMap() {
           <div>
             <Kicker>course flythrough</Kicker>
             <h2 className="mt-2 font-display font-semibold text-3xl sm:text-4xl">Watch the 5 km loop</h2>
-            <div className="mt-6 relative rounded-3xl overflow-hidden shadow-warm-lg aspect-video border border-black/5 bg-ink">
+            <div className="mt-6 mx-auto max-w-[320px] relative rounded-3xl overflow-hidden shadow-warm-lg aspect-[1206/1778] border border-black/5 bg-ink">
               <video
                 className="absolute inset-0 h-full w-full object-cover"
                 controls
                 playsInline
                 preload="metadata"
-                poster={IMAGES.course}
+                poster={`${process.env.PUBLIC_URL}/media/course-poster.jpg`}
                 data-testid="course-video"
               >
-                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" type="video/mp4" />
+                <source src={`${process.env.PUBLIC_URL}/media/course-preview.mp4`} type="video/mp4" />
               </video>
             </div>
             <p className="mt-3 text-xs text-ink-soft flex items-center gap-2">
-              <Play size={13} /> Placeholder flythrough — final course video coming soon.
+              <Play size={13} /> Full course flythrough — tap play to preview the route.
             </p>
           </div>
         </Reveal>
