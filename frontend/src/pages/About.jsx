@@ -82,12 +82,12 @@ export default function About() {
           <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-16 items-start">
             <Reveal className="lg:col-span-4">
               <div className="lg:sticky lg:top-28">
-                <div className="relative">
-                  <div className="absolute -inset-3 rounded-3xl bg-terracotta/15" aria-hidden="true" />
+                <div className="relative w-40 sm:w-48">
+                  <div className="absolute -inset-2 rounded-2xl bg-terracotta/15" aria-hidden="true" />
                   <img
                     src={FOUNDER_IMG}
                     alt="Luc DiFlavio, Race Founder & Director"
-                    className="relative rounded-3xl object-cover w-full aspect-[3/4] shadow-warm-lg"
+                    className="relative rounded-2xl object-cover w-full aspect-[3/4] shadow-warm-lg"
                     data-testid="founder-photo"
                   />
                 </div>
