@@ -28,6 +28,19 @@ const CHAPTERS = [
   },
 ];
 
+const FOUNDER_NOTE = [
+  "Ever since I started racing, I’ve been amazed by the way running brings people together. Watching families and friends show up to support one another has always been one of my favourite parts of the sport.",
+  "I run for many reasons, but what I value most is the community that running creates. Sharing the road with people who have the same passion, excitement, and goals as you is something truly special.",
+  "Last year, I ran the Buffalo Turkey Trot, and it was one of the best race experiences I’ve ever had. Hundreds of people lined up at the start, all with the same simple goal: to finish. Along the 8 km course, the streets were filled with families, friends, and complete strangers cheering everyone on. The energy was incredible.",
+  "On my way home, I kept thinking: Why don’t we have something like this in Grimsby?",
+  "There wasn’t a local race that felt like it was truly for everyone — a place where experienced runners could chase a personal best, beginners could take on their first 5K, families could come out together, and everyone could simply have fun.",
+  "Running has always been about community, and I believe we can create that same feeling here in Grimsby. It may start small, but I can already imagine how much this race could grow and the community we could build around it, starting with one simple race.",
+  "At the same time, I’ve always wanted to find a way to give back to the community, but I never really knew how. Then I realized that the thing I do every single day — running — could be one of the best ways for me to make a difference.",
+  "The Turkey Trot is my way of combining something I’m incredibly passionate about with something bigger than myself. It gives us an opportunity to bring our community together, create a new Thanksgiving tradition, and raise money to support Inclusion West Niagara.",
+  "I hope this race becomes more than just an event. I hope it becomes something our community looks forward to every Thanksgiving — something that brings people together, gets families moving, supports a great cause, and reminds us what can happen when a community comes together.",
+  "This is just the beginning. I can’t wait to see you at the start line.",
+];
+
 export default function About() {
   return (
     <>
@@ -53,6 +66,34 @@ export default function About() {
             </div>
           </Reveal>
         ))}
+      </section>
+
+      <section className="bg-cream-200 py-24 sm:py-32" data-testid="founder-note">
+        <div className="mx-auto max-w-3xl px-5 sm:px-8">
+          <Reveal>
+            <Kicker>from the founder</Kicker>
+            <h2 className="mt-2 font-display font-semibold tracking-tight text-4xl sm:text-5xl">
+              A note from the Race Founder &amp; Director
+            </h2>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <div className="mt-8 space-y-5 text-base sm:text-lg text-ink-soft leading-relaxed">
+              {FOUNDER_NOTE.map((p, i) => (
+                <p
+                  key={i}
+                  className={i === 0 ? "first-letter:font-display first-letter:text-6xl first-letter:font-semibold first-letter:text-terracotta first-letter:float-left first-letter:mr-3 first-letter:leading-[0.8]" : ""}
+                >
+                  {p}
+                </p>
+              ))}
+            </div>
+            <div className="mt-10 border-t border-ink/10 pt-8">
+              <p className="font-accent text-5xl text-terracotta leading-none">Luc DiFlavio</p>
+              <p className="mt-3 font-semibold text-ink">Founder &amp; Race Director</p>
+              <p className="text-sm text-ink-soft">Grimsby on the Lake Turkey Trot</p>
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       <section className="mx-auto max-w-7xl px-5 sm:px-8 pb-24 sm:pb-32">
