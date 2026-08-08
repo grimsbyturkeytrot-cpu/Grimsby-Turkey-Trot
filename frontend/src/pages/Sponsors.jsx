@@ -22,7 +22,7 @@ export default function Sponsors() {
       await api.post("/contact", {
         name: form.name,
         email: form.email,
-        subject: `Sponsorship Inquiry — ${form.company || form.name}`,
+        subject: `Sponsorship Inquiry, ${form.company || form.name}`,
         message: `Company/Organization: ${form.company}\n\n${form.message}`,
       });
       toast.success("Thanks! Your sponsorship inquiry has been sent.");
@@ -53,7 +53,7 @@ export default function Sponsors() {
               </h2>
               <p className="mt-4 max-w-md text-cream/80 leading-relaxed">
                 Sponsorship packages include shirt placement, banners at the finish line and social media
-                shout-outs — plus the good feeling of funding inclusion in West Niagara. Send us a note and
+                shout-outs, plus the good feeling of funding inclusion in West Niagara. Send us a note and
                 we'll get right back to you with our sponsor kit.
               </p>
               <a
@@ -69,7 +69,7 @@ export default function Sponsors() {
               <div className="rounded-3xl bg-white/10 border border-cream/20 p-10 text-center" data-testid="sponsor-success">
                 <CheckCircle2 size={44} className="mx-auto text-ochre" />
                 <h3 className="mt-4 font-display text-2xl font-semibold">Inquiry sent!</h3>
-                <p className="mt-2 text-cream/80">Thank you for your interest in sponsoring — we'll be in touch shortly.</p>
+                <p className="mt-2 text-cream/80">Thank you for your interest in sponsoring, we'll be in touch shortly.</p>
               </div>
             ) : (
               <form onSubmit={submit} className="space-y-4" data-testid="sponsor-form">

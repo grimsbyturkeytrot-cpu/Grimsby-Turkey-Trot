@@ -3,7 +3,7 @@ import { EVENT } from "../lib/site";
 
 export const Seo = ({ title, description, path = "" }) => {
   useEffect(() => {
-    const full = title ? `${title} — ${EVENT.name}` : EVENT.name;
+    const full = title ? `${title}, ${EVENT.name}` : EVENT.name;
     document.title = full;
     const setMeta = (name, content, attr = "name") => {
       let el = document.querySelector(`meta[${attr}="${name}"]`);

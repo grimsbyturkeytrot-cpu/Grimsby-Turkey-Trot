@@ -12,7 +12,7 @@ export default function Results() {
       <PageHeader
         chapter="the finish line"
         title="Official race results."
-        sub={`Results haven't been posted yet — the ${EVENT.shortName} takes place ${EVENT.dateLabel}. Check back here shortly after the race for official chip-timed times.`}
+        sub={`Results haven't been posted yet, the ${EVENT.shortName} takes place ${EVENT.dateLabel}. Check back here shortly after the race for official chip-timed times.`}
       />
 
       <section className="mx-auto max-w-3xl px-5 sm:px-8 pb-24 sm:pb-32">

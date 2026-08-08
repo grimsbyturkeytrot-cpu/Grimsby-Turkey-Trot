@@ -62,7 +62,7 @@ export default function Contact() {
             <div className="rounded-3xl bg-white border border-black/5 shadow-warm p-10 text-center" data-testid="contact-success">
               <CheckCircle2 size={44} className="mx-auto text-forest" />
               <h3 className="mt-4 font-display text-2xl font-semibold">Message sent!</h3>
-              <p className="mt-2 text-ink-soft">Thanks for reaching out — we'll reply as soon as we can.</p>
+              <p className="mt-2 text-ink-soft">Thanks for reaching out, we'll reply as soon as we can.</p>
             </div>
           ) : (
             <form onSubmit={submit} className="rounded-3xl bg-white border border-black/5 shadow-warm p-8 sm:p-10 space-y-4" data-testid="contact-form">

@@ -43,7 +43,7 @@ export const NAV = [
 export const SCHEDULE = [
   { time: "7:30 AM", title: "Bib Pickup Opens", desc: "Grab your race kit, timing chip and cheer on friends at Casablanca Beach." },
   { time: "8:45 AM", title: "Kids 1 km Dash", desc: "Our littlest trotters take the lead. Every finisher earns a medal." },
-  { time: "9:00 AM", title: "5 km Run / Walk", desc: "The main event along the shoreline — run it, walk it, or stroll with the family." },
+  { time: "9:00 AM", title: "5 km Run / Walk", desc: "The main event along the shoreline, run it, walk it, or stroll with the family." },
   { time: "10:30 AM", title: "Awards & Celebration", desc: "Prizes, post-race snacks for an energy boost, and a cheer for every finisher." },
 ];
 
@@ -79,7 +79,7 @@ export const IMAGES = {
 export const FAQS = [
   { q: "When and where is the Turkey Trot?", a: "Saturday, October 10, 2026 at Casablanca Beach, 565 N Service Rd, Grimsby, ON. Bib pickup opens at 7:30 AM." },
   { q: "What distances are offered?", a: "A chip-timed 5 km Run/Walk (9:00 AM) and a Kids 1 km Dash (8:45 AM) for ages 4–12." },
-  { q: "Can I walk the 5 km?", a: "Absolutely! The 5 km is a Run/Walk — walkers, strollers and families are all welcome." },
+  { q: "Can I walk the 5 km?", a: "Absolutely! The 5 km is a Run/Walk, walkers, strollers and families are all welcome." },
   { q: "Where does the money go?", a: "100% of net proceeds support Inclusion West Niagara, empowering people of all abilities across our community." },
   { q: "Is there day-of registration?", a: "Yes, subject to availability. We strongly recommend registering online in advance to guarantee your race kit and shirt." },
   { q: "Are dogs allowed?", a: "Leashed, friendly dogs are welcome at the walk. Please keep them to the back of the pack for everyone's safety." },

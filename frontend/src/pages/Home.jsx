@@ -54,7 +54,7 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.7 }}
             className="mt-6 max-w-xl text-base sm:text-lg text-cream/85 leading-relaxed"
           >
-            A family-friendly 5 km run/walk & Kids Dash on the shore of Lake Ontario in Grimsby —
+            A family-friendly 5 km run/walk & Kids Dash on the shore of Lake Ontario in Grimsby,
             raising every dollar for {EVENT.charity}.
           </motion.p>
 

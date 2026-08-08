@@ -32,7 +32,7 @@ export default function RaceMap() {
               </video>
             </div>
             <p className="mt-3 text-xs text-ink-soft flex items-center gap-2">
-              <Play size={13} /> Full course flythrough — tap play to preview the route.
+              <Play size={13} /> Full course flythrough, tap play to preview the route.
             </p>
           </div>
         </Reveal>

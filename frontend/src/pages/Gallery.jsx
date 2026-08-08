@@ -12,7 +12,7 @@ export default function Gallery() {
       <PageHeader
         chapter="the memories"
         title="Photo gallery."
-        sub={`The ${EVENT.shortName} hasn't happened yet — our gallery will fill up with smiles, costumes and finish-line moments after ${EVENT.dateLabel}.`}
+        sub={`The ${EVENT.shortName} hasn't happened yet, our gallery will fill up with smiles, costumes and finish-line moments after ${EVENT.dateLabel}.`}
       />
 
       <section className="mx-auto max-w-3xl px-5 sm:px-8 pb-24 sm:pb-32">

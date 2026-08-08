@@ -86,7 +86,7 @@ export default function Registration() {
               </div>
               <h3 className="mt-6 font-display text-3xl font-semibold">Finisher medal</h3>
               <p className="mt-3 text-cream/75 leading-relaxed">
-                Cross the line and every runner — from the Kids 1 km Dash to the 5 km — earns a keepsake finisher medal.
+                Cross the line and every runner, from the Kids 1 km Dash to the 5 km, earns a keepsake finisher medal.
               </p>
             </div>
           </Reveal>

@@ -9,7 +9,7 @@ const CHAPTERS = [
   {
     n: "01",
     title: "It started with a neighbourhood jog.",
-    body: "A handful of friends wanted to shake off the Thanksgiving feast and do a little good. One lap of Casablanca Beach later, the On The Lake Turkey Trot was born — equal parts fun run and community potluck.",
+    body: "A handful of friends wanted to shake off the Thanksgiving feast and do a little good. One lap of Casablanca Beach later, the On The Lake Turkey Trot was born, equal parts fun run and community potluck.",
   },
   {
     n: "02",
@@ -33,11 +33,11 @@ const FOUNDER_NOTE = [
   "I run for many reasons, but what I value most is the community that running creates. Sharing the road with people who have the same passion, excitement, and goals as you is something truly special.",
   "Last year, I ran the Buffalo Turkey Trot, and it was one of the best race experiences I’ve ever had. Hundreds of people lined up at the start, all with the same simple goal: to finish. Along the 8 km course, the streets were filled with families, friends, and complete strangers cheering everyone on. The energy was incredible.",
   "On my way home, I kept thinking: Why don’t we have something like this in Grimsby?",
-  "There wasn’t a local race that felt like it was truly for everyone — a place where experienced runners could chase a personal best, beginners could take on their first 5K, families could come out together, and everyone could simply have fun.",
+  "There wasn’t a local race that felt like it was truly for everyone, a place where experienced runners could chase a personal best, beginners could take on their first 5K, families could come out together, and everyone could simply have fun.",
   "Running has always been about community, and I believe we can create that same feeling here in Grimsby. It may start small, but I can already imagine how much this race could grow and the community we could build around it, starting with one simple race.",
-  "At the same time, I’ve always wanted to find a way to give back to the community, but I never really knew how. Then I realized that the thing I do every single day — running — could be one of the best ways for me to make a difference.",
+  "At the same time, I’ve always wanted to find a way to give back to the community, but I never really knew how. Then I realized that the thing I do every single day, running, could be one of the best ways for me to make a difference.",
   "The Turkey Trot is my way of combining something I’m incredibly passionate about with something bigger than myself. It gives us an opportunity to bring our community together, create a new Thanksgiving tradition, and raise money to support Inclusion West Niagara.",
-  "I hope this race becomes more than just an event. I hope it becomes something our community looks forward to every Thanksgiving — something that brings people together, gets families moving, supports a great cause, and reminds us what can happen when a community comes together.",
+  "I hope this race becomes more than just an event. I hope it becomes something our community looks forward to every Thanksgiving, something that brings people together, gets families moving, supports a great cause, and reminds us what can happen when a community comes together.",
   "This is just the beginning. I can’t wait to see you at the start line.",
 ];
 
