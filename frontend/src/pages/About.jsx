@@ -41,6 +41,8 @@ const FOUNDER_NOTE = [
   "This is just the beginning. I can’t wait to see you at the start line.",
 ];
 
+const FOUNDER_IMG = `${process.env.PUBLIC_URL}/media/founder.jpg`;
+
 export default function About() {
   return (
     <>
@@ -69,30 +71,47 @@ export default function About() {
       </section>
 
       <section className="bg-cream-200 py-24 sm:py-32" data-testid="founder-note">
-        <div className="mx-auto max-w-3xl px-5 sm:px-8">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Reveal>
             <Kicker>from the founder</Kicker>
-            <h2 className="mt-2 font-display font-semibold tracking-tight text-4xl sm:text-5xl">
+            <h2 className="mt-2 font-display font-semibold tracking-tight text-4xl sm:text-5xl max-w-3xl">
               A note from the Race Founder &amp; Director
             </h2>
           </Reveal>
-          <Reveal delay={0.1}>
-            <div className="mt-8 space-y-5 text-base sm:text-lg text-ink-soft leading-relaxed">
-              {FOUNDER_NOTE.map((p, i) => (
-                <p
-                  key={i}
-                  className={i === 0 ? "first-letter:font-display first-letter:text-6xl first-letter:font-semibold first-letter:text-terracotta first-letter:float-left first-letter:mr-3 first-letter:leading-[0.8]" : ""}
-                >
-                  {p}
-                </p>
-              ))}
-            </div>
-            <div className="mt-10 border-t border-ink/10 pt-8">
-              <p className="font-accent text-5xl text-terracotta leading-none">Luc DiFlavio</p>
-              <p className="mt-3 font-semibold text-ink">Founder &amp; Race Director</p>
-              <p className="text-sm text-ink-soft">Grimsby on the Lake Turkey Trot</p>
-            </div>
-          </Reveal>
+
+          <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-16 items-start">
+            <Reveal className="lg:col-span-4">
+              <div className="lg:sticky lg:top-28">
+                <div className="relative">
+                  <div className="absolute -inset-3 rounded-3xl bg-terracotta/15" aria-hidden="true" />
+                  <img
+                    src={FOUNDER_IMG}
+                    alt="Luc DiFlavio, Race Founder & Director"
+                    className="relative rounded-3xl object-cover w-full aspect-[3/4] shadow-warm-lg"
+                    data-testid="founder-photo"
+                  />
+                </div>
+                <div className="mt-6">
+                  <p className="font-accent text-4xl text-terracotta leading-none">Luc DiFlavio</p>
+                  <p className="mt-2 font-semibold text-ink">Founder &amp; Race Director</p>
+                  <p className="text-sm text-ink-soft">Grimsby on the Lake Turkey Trot</p>
+                </div>
+              </div>
+            </Reveal>
+
+            <Reveal delay={0.1} className="lg:col-span-8">
+              <div className="space-y-5 text-base sm:text-lg text-ink-soft leading-relaxed">
+                {FOUNDER_NOTE.map((p, i) => (
+                  <p
+                    key={i}
+                    className={i === 0 ? "first-letter:font-display first-letter:text-6xl first-letter:font-semibold first-letter:text-terracotta first-letter:float-left first-letter:mr-3 first-letter:leading-[0.8]" : ""}
+                  >
+                    {p}
+                  </p>
+                ))}
+              </div>
+            </Reveal>
+          </div>
         </div>
       </section>
 
